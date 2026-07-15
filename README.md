@@ -1,6 +1,6 @@
 # A/B Test Analysis: Feature Rollout Ship Decision
 
-A single-script A/B testing workflow for deciding whether to ship a product change —
+A single-script A/B testing workflow for deciding whether to ship a product change
 metric engineering, significance testing (Welch's t-test + Mann-Whitney robustness check),
 multiple-comparison correction (Benjamini-Hochberg), a Sample Ratio Mismatch health check,
 retrospective + prospective power analysis, guardrail metrics, and an automated
@@ -28,11 +28,7 @@ ship / hold / no-ship decision.
 - Purchases
 
 > **Dataset:** Kaggle ["A/B Testing
-> Dataset"](https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset) — daily
-> aggregated marketing-campaign telemetry, used here as a stand-in for a feature-rollout
-> experiment measured at the day level (`Control Campaign` = feature off, `Test Campaign`
-> = feature on). The methodology is what's being demonstrated; the same code runs
-> unchanged on real rollout telemetry of the same shape.
+> Dataset"](https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset) 
 
 All of the code, the metric explanations, and the full run output live in
 **[`ANALYSIS.md`](./ANALYSIS.md)**.
